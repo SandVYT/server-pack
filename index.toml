@@ -1,0 +1,602 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/appleskin-fabric-mc26.3-3.0.10.jar.pw.toml"
+hash = "fecae4ef5982067c6749bcd163572a5a5ff857e538abf0eddae8610c490a66f0"
+metafile = true
+
+[[files]]
+file = "mods/archers-fabric-3.1.4+26.3.jar.pw.toml"
+hash = "dcac7f1fe7768d2d9ab9f8a7a89f2fba7a588955b346b529b4ba3bddc32adb2e"
+metafile = true
+
+[[files]]
+file = "mods/architectury-fabric-22.0.6.jar.pw.toml"
+hash = "cab3eebdefdbb632bd0cffe57fac94c90c0d75592525aa30377565c4ee676e5c"
+metafile = true
+
+[[files]]
+file = "mods/armor_model_api-fabric-1.1.2+26.3.jar.pw.toml"
+hash = "d710af55767d5f3b60061fac5d54b954acf85e48222bb99ec18bc91febdf4381"
+metafile = true
+
+[[files]]
+file = "mods/atmosfera-2.7.4+mc26.3.jar.pw.toml"
+hash = "14ad994dd34d648ea7dfc649c321142078405afa873545b2141bbfeeeb5bd6cd"
+metafile = true
+
+[[files]]
+file = "mods/baguettelib-26.3-Fabric-2.0.8.jar.pw.toml"
+hash = "a8ab410affedf6109a71c32762b1525584c22a9039b63137b9ee664b5af1e91a"
+metafile = true
+
+[[files]]
+file = "mods/balm-fabric-26.3-26.3.0.3.jar.pw.toml"
+hash = "14573c7774aedc66e4a54cf656b9bf551ddd98ac67534112609e8a88f712f1f1"
+metafile = true
+
+[[files]]
+file = "mods/bclib-26.302.1.jar.pw.toml"
+hash = "c35c030088404dcdd6bb5e511ab68e2e11ea1bcbd6382f919f399fb3461e6736"
+metafile = true
+
+[[files]]
+file = "mods/betterarcheology-fabric-26.3-1.3.9.jar.pw.toml"
+hash = "aed7049b0948ed6d478aee6a50f7a1cc2970a437999b444f5a0dd23770891f15"
+metafile = true
+
+[[files]]
+file = "mods/better-end-26.302.1.jar.pw.toml"
+hash = "19143c57e39b412489c3b94699ba26546e42eb954a6d665d6ff9fdcbdf47a810"
+metafile = true
+
+[[files]]
+file = "mods/better-nether-26.302.1.jar.pw.toml"
+hash = "24cc58d7cb4bec9884415a11d19f8d751a9ecb5a34fd7d28d6e126ca92b12771"
+metafile = true
+
+[[files]]
+file = "mods/boss_checklist-5.3.1.jar.pw.toml"
+hash = "5f825042bee3e2bd843c3a3d75ac7e6a83f0bf1b1faa78f94cdde97f2933ffca"
+metafile = true
+
+[[files]]
+file = "mods/bundle-api-fabric-5.0.0+26.3.jar.pw.toml"
+hash = "894cb09598d7e8ab7ae0b7114387a6fd07121154a33957c282cf30aa3e96898c"
+metafile = true
+
+[[files]]
+file = "mods/carryon-fabric-26.3-2.12.1.jar.pw.toml"
+hash = "fe2d48b5bd85b52d9f7c01ee0e175849051cf970f33297cad9225032abc6ca2f"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config-fabric-26.3.159.jar.pw.toml"
+hash = "19fea277e936e2f7cab73d0da70107d96917c08f45000ea02fe9af4d5bd0f8ab"
+metafile = true
+
+[[files]]
+file = "mods/continuity-3.0.1+26.3.jar.pw.toml"
+hash = "7cdd02914f15ab57305bced2c2f02965945aaee3a8cb5df9a705e763ae73afd9"
+metafile = true
+
+[[files]]
+file = "mods/delightlib-26.09.16-26.3-fabric.jar.pw.toml"
+hash = "76a62ba1b9ae41dcceecf8f746fc7c9bcdc8669853485032d9f93fd867758a07"
+metafile = true
+
+[[files]]
+file = "mods/entity_model_features-3.3.12-26.3-fabric.jar.pw.toml"
+hash = "be6e448ce74827a2e4744e7b4d45697bb649a19619917814e73471de7d7c73d1"
+metafile = true
+
+[[files]]
+file = "mods/entity_texture_features-7.2.7-26.3-fabric.jar.pw.toml"
+hash = "bfe9c82c473f5f503c9ff4c1dd458cbfca742fd75f73fafb68d593551ddee988"
+metafile = true
+
+[[files]]
+file = "mods/entityculling-fabric-1.11.3-mc26.3.jar.pw.toml"
+hash = "fc0311400199d9094d7a936fbd5a9fbfa8d7e3b00767b764797c522c45c6b184"
+metafile = true
+
+[[files]]
+file = "mods/ExplorersCompass-26.3-2.5.2-fabric.jar.pw.toml"
+hash = "b942f380e3520a71427749cdd97ec57ed2a6adf245fe3a6d9a99885778733401"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api-0.165.2+26.3.jar.pw.toml"
+hash = "4ea6abcfe0dc8dde8e269b1f1ec44e768bc9adb5e679524503b4eeb3485749db"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar.pw.toml"
+hash = "8e8a8e29b9f6c05ae8d805264fdc7fa659fe1b34841b32660c206f3fbb1e2247"
+metafile = true
+
+[[files]]
+file = "mods/FarmersDelight-26.3-3.6.30+refabricated.jar.pw.toml"
+hash = "1db61ac8410d0e48aaa12b9a0f139df421095b48b3199a91c6c49dee0506ec65"
+metafile = true
+
+[[files]]
+file = "mods/ForgeConfigAPIPort-v26.3.1-mc26.3.x-Fabric.jar.pw.toml"
+hash = "7f36ad2017e3039997c25a270c279595d4458cda54075e3281a4aeda99ab3b59"
+metafile = true
+
+[[files]]
+file = "mods/friendsandfoes-fabric-5.0.4+mc26.3.jar.pw.toml"
+hash = "34b936eb8fe082b678d4200abcdc095f42398fb890b9e91996c23b3ce2ee8f4a"
+metafile = true
+
+[[files]]
+file = "mods/gatewayofdoom-fabric-26.3-2.3.7.jar.pw.toml"
+hash = "cf95fd066f959b19530bd56f19291014b32c309e8c2d4d6c48912fd8d0c4e2b7"
+metafile = true
+
+[[files]]
+file = "mods/geckolib-fabric-26.3-5.5.7.jar.pw.toml"
+hash = "89bdedf17946d3dc3ed461d182fef7321e8d4d33f0cb463840a3b5c5cdb152c9"
+metafile = true
+
+[[files]]
+file = "mods/GlitchCore-fabric-26.3-26.3.0.0.5.jar.pw.toml"
+hash = "ac68d752846384c0841efad9b5b1deec2ead8e30f9b6cd2fd63c2f7d58c14b4f"
+metafile = true
+
+[[files]]
+file = "mods/graveyard-FABRIC-4.0.0+mc26.3.jar.pw.toml"
+hash = "04ee059c045a5e0c900fd77eda69ac7ce840b48616cd4442326033ff0d8b8ff5"
+metafile = true
+
+[[files]]
+file = "mods/InventoryProfilesNext-fabric-26.3-2.3.8.jar.pw.toml"
+hash = "7371a10d303e8b5b886d2eb4c67e0a4413a699dedea9511c0b30337c7fa6ad5f"
+metafile = true
+
+[[files]]
+file = "mods/iris-fabric-1.11.7+mc26.3.jar.pw.toml"
+hash = "335605823c7858ab71ac52c4ecc9ec98f96dd8f1daf92edf327a33e560b6c419"
+metafile = true
+
+[[files]]
+file = "mods/Jade-mc26.3-Fabric-26.3.5.jar.pw.toml"
+hash = "534eb9afaa83a691360b426788b0fdbef9cf9beec19adfe1c8ae9b64713a4743"
+metafile = true
+
+[[files]]
+file = "mods/jei-26.3-fabric-31.14.0.72.jar.pw.toml"
+hash = "cd8dd7d826b05db880ba98fa16b44285200cb6f332db779182ca3bf3016672b9"
+metafile = true
+
+[[files]]
+file = "mods/jewelry-fabric-2.5.1+26.3.jar.pw.toml"
+hash = "d9d3a6403e6dfc135637e1910651d6cb0edcdac8e18ea440e45cdd1e955058b4"
+metafile = true
+
+[[files]]
+file = "mods/lib-5555ff-v1.3.4.jar.pw.toml"
+hash = "8a2acb73aa9a47d8bff1488b486a232191cccfc7ba4cece641499f60268b8dd9"
+metafile = true
+
+[[files]]
+file = "mods/libIPN-fabric-26.3-6.9.0.jar.pw.toml"
+hash = "b52730a4472d275de3776d80e2a7ad343bd0bc968fb6544c6f61def7d55b51a7"
+metafile = true
+
+[[files]]
+file = "mods/litematica-fabric-26.3-0.29.1.jar.pw.toml"
+hash = "c0fb4878ebc54c21a41b39a0b804ca99606653619e678b1fc4dbdd5367aadeec"
+metafile = true
+
+[[files]]
+file = "mods/lootr-fabric-26.3-1.25.42.124.jar.pw.toml"
+hash = "37683b60aec469d2cafa8a719869a24ad78a2ea6b96bef62ba754042b76da20e"
+metafile = true
+
+[[files]]
+file = "mods/malilib-fabric-26.3-0.30.2.jar.pw.toml"
+hash = "31964b2ff39abcf4d455b045ce6934f210798a3d4516c5c67b2199ef98e8ff02"
+metafile = true
+
+[[files]]
+file = "mods/mcw-furniture-3.4.2-mc26.3fabric.jar.pw.toml"
+hash = "b95920b69a6a14fddfcb2cf5e5202ccb3e3b2507bee2ede13572fcfa506978f4"
+metafile = true
+
+[[files]]
+file = "mods/mezz_config-26.3-fabric-0.6.10.jar.pw.toml"
+hash = "5b6cca4594fb833c0f30d413198bb805ba8e87d1d0285c84de70ea1bc4993067"
+metafile = true
+
+[[files]]
+file = "mods/mob-heads-v4.5.0.1.jar.pw.toml"
+hash = "8748514ea785f0f612314fad6161a12111e3053a8318c68f64e178ae48c8df3f"
+metafile = true
+
+[[files]]
+file = "mods/modmenu-21.0.0.jar.pw.toml"
+hash = "e8b22aa11c3346f0d564d60dd2dd8be99b40f99b6c534cd6a6ae3b5f7ef02259"
+metafile = true
+
+[[files]]
+file = "mods/moredelight-26.09.16-26.3-fabric.jar.pw.toml"
+hash = "9eceda72cff12ee49ec3f3fb21c2e195a6e3f3064010e40974d3645647bafdbd"
+metafile = true
+
+[[files]]
+file = "mods/mru-1.0.45+26.3-fabric.jar.pw.toml"
+hash = "09b7948a2249ba64032a22befa9b54ca55392ba8fb3c4af47167f5f0cec99093"
+metafile = true
+
+[[files]]
+file = "mods/mutantmonsters-v26.3.1-mc26.3.x+fabric.jar.pw.toml"
+hash = "5487ee04aba39dedd73f4ddc857e062d54631645c9ca9007c9c1632745dca9a8"
+metafile = true
+
+[[files]]
+file = "mods/naturalist-2.0.7-fabric-26.3.jar.pw.toml"
+hash = "8677231a10e3229217750a6b717a2e3945318a09aa8d30a5e3d6233200e4f7de"
+metafile = true
+
+[[files]]
+file = "mods/NaturesCompass-26.3-2.5.1-fabric.jar.pw.toml"
+hash = "a1d4c9d0fccf556cb405bcee2153e80a7a06143658ed7bd4845d772c3741e10f"
+metafile = true
+
+[[files]]
+file = "mods/nuit-fabric-1.0.0-beta.6+mc26.3.jar.pw.toml"
+hash = "59e633b9ac91d752af9885733cdc8f59835c722c5133c2a54f2ce774c55308cf"
+metafile = true
+
+[[files]]
+file = "mods/paladins-fabric-3.1.4.1+26.3.jar.pw.toml"
+hash = "90e3cbc1dcf4a221a7dc97e3e00e01ad1fef6e012a17ed7de1d8beaa441dee16"
+metafile = true
+
+[[files]]
+file = "mods/particular-26.3-Fabric-1.6.1.jar.pw.toml"
+hash = "11b8999eccde7a56684059ba6cf68188811659bfe7b0d959e38613be06a110a0"
+metafile = true
+
+[[files]]
+file = "mods/placeholder-api-3.2.0+26.3.jar.pw.toml"
+hash = "0ea1bdd8f288907fa275ffee3edffd6ca68b7df23cdff870be3cb4575f536a36"
+metafile = true
+
+[[files]]
+file = "mods/PlayerAnimationLibMerged-1.2.8+mc.26.3.jar.pw.toml"
+hash = "c17d564b820ac8d6de97abd5780bfc11e2706d4f1fe07cdbaefa519d50243b07"
+metafile = true
+
+[[files]]
+file = "mods/PresenceFootsteps-1.14.1+26.3.jar.pw.toml"
+hash = "ab8fdb1101175a63af42a849431bca572aa96f98644a926cc42b3cd41c5c70a1"
+metafile = true
+
+[[files]]
+file = "mods/puzzleslib-v26.3.18-mc26.3.x+fabric.jar.pw.toml"
+hash = "4823e67f418cc10e93465b2f9a9108df9472e188ef9a24b125f90fd737ea5106"
+metafile = true
+
+[[files]]
+file = "mods/ranged_weapon_api-fabric-4.0.0+26.3.jar.pw.toml"
+hash = "c3e3d1108bcf4727252d877e208dd3d9fffe2ae4b6003e7bba5f2aed437e7bc2"
+metafile = true
+
+[[files]]
+file = "mods/relics-fabric-1.4.1+26.3.jar.pw.toml"
+hash = "170a5e2692377419d44ee202d80f82bf0cc0f29acffabdf3b06045ed459ccb22"
+metafile = true
+
+[[files]]
+file = "mods/ResourcefulConfig-6.0.2.jar.pw.toml"
+hash = "bcb832451c424835d77993935f5de22b4f743e062f2b84ed57793dd99ba6d19d"
+metafile = true
+
+[[files]]
+file = "mods/ResourcefulLib-6.0.1.jar.pw.toml"
+hash = "973462ef5cd3ce9959434478ffcb93bc97cf37842711b886a159ee06c7295401"
+metafile = true
+
+[[files]]
+file = "mods/rogues-fabric-3.1.4.1+26.3.jar.pw.toml"
+hash = "334f0538352a1250dd2b4f2e227b0c4966321d19c658097ed5d0ae9d66ac5fff"
+metafile = true
+
+[[files]]
+file = "mods/runes-fabric-1.3.2+26.3.jar.pw.toml"
+hash = "6e5ed1d62036fedb3160d0adf92527eb313fd72b22946867ecb5950bdd7b0aa9"
+metafile = true
+
+[[files]]
+file = "mods/seasonhud-fabric-26.3-2.0.11.jar.pw.toml"
+hash = "251c6f0a71acbadad6db89431f64184d587bbd61301709d662be3adfd998e143"
+metafile = true
+
+[[files]]
+file = "mods/SereneSeasons-fabric-26.3-26.1.2.0.7.jar.pw.toml"
+hash = "b1a50564b86492baad1c79d0302cdb572c2e189f4f01c351655ca7f1b6ff38e7"
+metafile = true
+
+[[files]]
+file = "mods/shogi-fabric-26.3-26.3.0.3.jar.pw.toml"
+hash = "456621e729a4466d264b5045d93da68bdd30f9dfec8a737d07823afd7cbdf822"
+metafile = true
+
+[[files]]
+file = "mods/sodium-fabric-0.9.2+mc26.3.jar.pw.toml"
+hash = "95afcd13ce17f58d027ce86d54fbfb094669d7c6d2387777c4432dae0bf88bc8"
+metafile = true
+
+[[files]]
+file = "mods/sound-physics-remastered-fabric-1.5.4+26.3.jar.pw.toml"
+hash = "5d807efd3e7216f427b03937d426524afc1081f06d9075907e69e8599da7e0c6"
+metafile = true
+
+[[files]]
+file = "mods/sounds-2.6.0+26.3-fabric.jar.pw.toml"
+hash = "2e3cfe4c95c868f8832a7e6d828f2a1bc83bad76c16ae869414493c0c8cfb49f"
+metafile = true
+
+[[files]]
+file = "mods/spell_engine-fabric-1.10.9+26.3.jar.pw.toml"
+hash = "1a1d87a4049050f8377637bc74c4e9ec9ee1fee673faea18bbb004bba4a224cf"
+metafile = true
+
+[[files]]
+file = "mods/spell_power-fabric-1.6.2+26.3.jar.pw.toml"
+hash = "8b0d9d64210cfcd72509004c1e7ece5ee5d1960bfc8a1ba03705207f3362ffe1"
+metafile = true
+
+[[files]]
+file = "mods/stack-to-nearby-chests-mc26.3-0.5.20.jar.pw.toml"
+hash = "e7ecf3cba2e4a6911820c4be7d8a67ee80bb5e45ab4a69185520b668b29d02d3"
+metafile = true
+
+[[files]]
+file = "mods/storagedelight-26.10.05-26.3-fabric.jar.pw.toml"
+hash = "0ecfeb43298386e964145c2af6c44dcd70268f0862ea0c4157594400460a32b8"
+metafile = true
+
+[[files]]
+file = "mods/structure_pool_api-fabric-1.3.0+26.3.jar.pw.toml"
+hash = "bb16335be84ed50dca6fdfbddd175bdc1605b4314888251d7f7b0378f8bbc131"
+metafile = true
+
+[[files]]
+file = "mods/toms_storage_fabric-26.3-2.12.2.jar.pw.toml"
+hash = "9faa713c2cefe997ec2cb70d5c92be07c98098a9da3e2f85d5484d9fb85451f1"
+metafile = true
+
+[[files]]
+file = "mods/travelersbackpack-fabric-26.3-11.4.3.jar.pw.toml"
+hash = "cfbaa6afd8222f01afc779ee69c9d444f0a8966fd9f3509adaafe66354eec20b"
+metafile = true
+
+[[files]]
+file = "mods/trinkets-4.2.1+26.3.jar.pw.toml"
+hash = "c27d791193bf93a6fe6c84c46f3dc8974b8316ac95cd36741f7ea8ab60ad0d89"
+metafile = true
+
+[[files]]
+file = "mods/veinminer-client-fabric-2.13.0.jar.pw.toml"
+hash = "2204b5b308151f19955ad61bf80e748e67bd2bb5bf6316209a1c878b8243cbd8"
+metafile = true
+
+[[files]]
+file = "mods/veinminer-fabric-2.13.0.jar.pw.toml"
+hash = "f514afbb43ebf08b40f85392824c4a503c83739ae22f39b1836383a4715ce662"
+metafile = true
+
+[[files]]
+file = "mods/villagertradingplus-fabric-mc26.3-1.1.0.jar.pw.toml"
+hash = "34d711e6e7a0ac937539ebeabc7bad01b93fbb84f0222c6df940b436425ef35c"
+metafile = true
+
+[[files]]
+file = "mods/waystones-fabric-26.3-26.3.0.2.jar.pw.toml"
+hash = "fed9bced6a18f0c0fee5f57b1bb2cb7cc4b3c763d8fe52fcfc59031007f7a690"
+metafile = true
+
+[[files]]
+file = "mods/wizards-fabric-3.1.4+26.3.jar.pw.toml"
+hash = "2b8265cb63c434923fca2194c775b18b5b031c66cfa5745a44d791e9205a7e4e"
+metafile = true
+
+[[files]]
+file = "mods/worldweaver-26.302.1.jar.pw.toml"
+hash = "6b727e9d93be35ea266b49cae0da8f9168cd7071e40eaccc57acdb94a7dd0612"
+metafile = true
+
+[[files]]
+file = "mods/xaerominimap-fabric-26.3-26.6.2.jar.pw.toml"
+hash = "0c88903b5b1a82461fdb9f9a9ab99bfb110705ac49036099d2fde80f3c21ba11"
+metafile = true
+
+[[files]]
+file = "mods/xaeroworldmap-fabric-26.3-1.47.2.jar.pw.toml"
+hash = "7cd182756891fe29a24a7b90bc719bc4530c6a9741451ed3c2f6cb404b7b0db9"
+metafile = true
+
+[[files]]
+file = "mods/yet_another_config_lib_v3-3.9.7+26.3-fabric.jar.pw.toml"
+hash = "1c14b36bf03a049eb08dbf1c56b6bf4ab81ad15a610964de8e2853fb4ef6475c"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Better Lanterns v1.4.0 - 26.2+26.3.zip.pw.toml"
+hash = "4acab11ed77f83ee233ff96cd7022fd1ea64fe92003e5cde8cdf7bfa4192430a"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Dramatic Skys Demo 1.5.3.36.6.zip.pw.toml"
+hash = "74d9b5e7641fd9432c6b135c08af9657b8a86dff44fe282e6fc5bc48dbdadf0f"
+metafile = true
+
+[[files]]
+file = "resourcepacks/FreshAnimations_v1.11.2_26.1+.zip.pw.toml"
+hash = "e8bc9cbf02cd6e1247279db107a0104ce68b728f8bb64578798a0c8b699fd405"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Os' Colorful Grasses (Tall).zip.pw.toml"
+hash = "6e2aa897952d4ff4b71d8a40bc1fbcf34447891e5d69dc95f912b7dd4ceae6e3"
+metafile = true
+
+[[files]]
+file = "resourcepacks/Whimscape_26.1-26.3_r3.zip.pw.toml"
+hash = "a6a35eb44327c5182330f165e92f687f13469d1a61cd142b032ccc498185e050"
+metafile = true
+
+[[files]]
+file = "shaderpacks/ComplementaryReimagined_r5.9.3.zip.pw.toml"
+hash = "65bd3d9d0c0bf6e0b9154a58631a9ad986dedc5b0a1f6e0e5f9d9c277a674cb7"
+metafile = true
+
+[[files]]
+file = "shaderpacks/ComplementaryUnbound_r5.9.3.zip.pw.toml"
+hash = "fde2dff1303e44270fd2bde94796d187126e6f96c93b814ee0a32bfe87bcd991"
+metafile = true
+
+[[files]]
+file = "schematics/DamAndWaterMill/dam_00_whole_build.litematic"
+hash = "e8583f70fb5e246ff3dae865da386dbbdbb9fc80091d01def5274cde99862d4f"
+
+[[files]]
+file = "schematics/DamAndWaterMill/dam_01_footings.litematic"
+hash = "4e48d914aab41ddaac18e0346ba0b276c8f6c08439d2203dfd815fd706dc3bca"
+
+[[files]]
+file = "schematics/DamAndWaterMill/dam_02_lower_wall.litematic"
+hash = "c1635c7502cf8318b01a1aa0121e7e7a43bec1c1d88a0eb0a8b3d7c0d7948ccc"
+
+[[files]]
+file = "schematics/DamAndWaterMill/dam_03_upper_wall_and_spillway_notch.litematic"
+hash = "742d203a546d7a5a313ea08dbde3aec0ba1c146908e118f21a727c463c0ccfce"
+
+[[files]]
+file = "schematics/DamAndWaterMill/dam_04_walkway_railings_and_lanterns.litematic"
+hash = "7a0caa5a36d347705e23e058d8edd3a0adf63d9160b86b1a42ac1de450e2825a"
+
+[[files]]
+file = "schematics/DamAndWaterMill/dam_05_spillway_and_lake.litematic"
+hash = "dd5e1b4dd3b8dace02db3715a03a1d7c38ade4b094a21bf906888bf94b1e93a2"
+
+[[files]]
+file = "schematics/DamAndWaterMill/dam_06_mill_house_walls.litematic"
+hash = "3b824b978a70a1eebf898ec80c5b7c5c003ba699258300b91f812861f18e6bc8"
+
+[[files]]
+file = "schematics/DamAndWaterMill/dam_07_mill_roof.litematic"
+hash = "47b107638d76782d46d43a336c8952893893ab9d53e094a19ed7eea24ee5231c"
+
+[[files]]
+file = "schematics/DamAndWaterMill/dam_08_water_wheel.litematic"
+hash = "1add0e40de17e9f3a25bfc8c2c437d84a747fb341abe3ce844d3c065c72b6704"
+
+[[files]]
+file = "schematics/LakeBridge/bridge_00_whole_build.litematic"
+hash = "af7cc4602140476e83dfe14fdefede7e8ae82c9c79f05f3be9098de8713ebd6b"
+
+[[files]]
+file = "schematics/LakeBridge/bridge_01_tower_piers.litematic"
+hash = "7d7538c683209e8b7ff12db258cb2a5bbe2ef9ed208e7acb2220270839ffd222"
+
+[[files]]
+file = "schematics/LakeBridge/bridge_02_west_tower_house_side.litematic"
+hash = "8daee976bf7a9b48f86a0ed930186f3b8e8b870481c4e62d087eb479731302dc"
+
+[[files]]
+file = "schematics/LakeBridge/bridge_03_east_tower_town_side.litematic"
+hash = "e4561e6e1f579abcbac0f8bc53197ac3057d151c54929b5c5df86a7f3d2e2d87"
+
+[[files]]
+file = "schematics/LakeBridge/bridge_04_deck_house_half.litematic"
+hash = "607c2e2384f1d27c93cbc7ebc517c88a557a1340d995991c1c2ff343a81cdb2a"
+
+[[files]]
+file = "schematics/LakeBridge/bridge_05_deck_town_half.litematic"
+hash = "c3f5b122d72ff241e07b2c974288ac018553b444ecd1aaedb398a5fb90f97e99"
+
+[[files]]
+file = "schematics/LakeBridge/bridge_06_anchors_and_ramps.litematic"
+hash = "8898b160c355b1412e8a087f5b55bd2d41bd25c597bc9ffba31def52198efd01"
+
+[[files]]
+file = "schematics/LakeBridge/bridge_07_main_cables.litematic"
+hash = "4e3857f596af56e0be102a3efc8a3594bc286b498cd889c7eb965767ea0fc544"
+
+[[files]]
+file = "schematics/LakeBridge/bridge_08_hangers.litematic"
+hash = "d0120838ed1444edc60b1e1d62369e50d698fdc926f06c5181b0f2053f7be4f7"
+
+[[files]]
+file = "schematics/LakeBridge/bridge_09_glass_rails_lights_and_glass_floor.litematic"
+hash = "3d8f46977bab4ef45420bf7a8911d0d64cbc0fac9e9eb51177952229fdbaaa38"
+
+[[files]]
+file = "schematics/LakeBridge/bridge_10_tower_balconies.litematic"
+hash = "e496630d805cc5b8341fd652d68fc5eeb685d4444d4647a39ce5d18aff9295bf"
+
+[[files]]
+file = "schematics/LakeBridge/bridge_11_glass_pavilion_and_waystone.litematic"
+hash = "3b450f377d491bbd5d2331d35796600f468fb8a70c8819f74a5391b6ad61b209"
+
+[[files]]
+file = "schematics/LakesideHouse/house_00_whole_build.litematic"
+hash = "053ea7422f3ce60e189e4269e9341ad56c942e18290b8b46a1edb8b2cdca4cb4"
+
+[[files]]
+file = "schematics/LakesideHouse/house_01_ground_slab_pond_and_deck.litematic"
+hash = "7fd8c92b2022a1768d2748cf529c77d4039fece275ba04c086206ef59862c289"
+
+[[files]]
+file = "schematics/LakesideHouse/house_02_ground_floor_walls.litematic"
+hash = "1f0053f797aae84a2bfd28c8dba5d4f480d71ba94f9a72f686f45cac91c91143"
+
+[[files]]
+file = "schematics/LakesideHouse/house_03_ground_floor_rooms.litematic"
+hash = "ed6ce32d8516b27758497ca8645bdd279d6796aa56a28f57cb44153ecaf3e80e"
+
+[[files]]
+file = "schematics/LakesideHouse/house_04_first_floor.litematic"
+hash = "0d35517daa24b333782cee372feb770b37df0805149c7e080c185a43410c69c7"
+
+[[files]]
+file = "schematics/LakesideHouse/house_05_first_floor_walls.litematic"
+hash = "dac177941216488474c5ae62f92797be0f0bd0d79b9a330871a20e574b62f958"
+
+[[files]]
+file = "schematics/LakesideHouse/house_06_upstairs_rooms.litematic"
+hash = "d4eb0ce0eaad78cabb4417fa8a92b12fe44d5c47cfc75560898358f9830ed174"
+
+[[files]]
+file = "schematics/LakesideHouse/house_07_roof_and_greenhouse_beds.litematic"
+hash = "3a14bc5a81525f0fed80873478c0c25fbcd9e52f620195a4b201cd3c49ffcb0b"
+
+[[files]]
+file = "schematics/LakesideHouse/house_08_greenhouse.litematic"
+hash = "a5461f43d2e12f22c05da9590949748c161f396298a59b3f00bbb25c70865074"
+
+[[files]]
+file = "schematics/LakesideHouse/house_09_stairs_and_lighting.litematic"
+hash = "ab4ad8b32d8c58b0e60e33633ae0983a281d2a29fd0a30a2f857e4180c21302c"
+
+[[files]]
+file = "schematics/LakesideHouse/house_10_lounge_and_kitchen.litematic"
+hash = "0f43be80bcc856fc9de2adca9359d06f4ed1f3d21af0c9476af5d08853fb56f1"
+
+[[files]]
+file = "schematics/LakesideHouse/house_11_hall_storage_room_and_armoury.litematic"
+hash = "19a21f6a61ecfcf0cebde337c7512666e06127d849d975ff5eaa79503c091b3d"
+
+[[files]]
+file = "schematics/LakesideHouse/house_12_bedrooms_study_en_suite_and_trophy_room.litematic"
+hash = "b49757909680169643b44ad4110495d61173018408d22c02b16a07d8b8565827"
+
+[[files]]
+file = "config/litematica.json"
+hash = "f3c628824cc8fc0e375ccb6d1f5bceda4d22232adf70872415dbeeae066312eb"
+preserve = true

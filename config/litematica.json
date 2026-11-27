@@ -1,0 +1,52 @@
+{
+  "Hotkeys": {
+    "openGuiMainMenu": {
+      "keys": "APOSTROPHE"
+    },
+    "addSelectionBox": {
+      "keys": "APOSTROPHE,A"
+    },
+    "layerModeNext": {
+      "keys": "APOSTROPHE,PAGE_UP"
+    },
+    "layerModePrevious": {
+      "keys": "APOSTROPHE,PAGE_DOWN"
+    },
+    "openGuiMaterialList": {
+      "keys": "APOSTROPHE,L"
+    },
+    "openGuiSchematicPlacements": {
+      "keys": "APOSTROPHE,P"
+    },
+    "openGuiSchematicVerifier": {
+      "keys": "APOSTROPHE,V"
+    },
+    "openGuiSelectionManager": {
+      "keys": "APOSTROPHE,S"
+    },
+    "openGuiSettings": {
+      "keys": "APOSTROPHE,C"
+    },
+    "pickBlockToggle": {
+      "keys": "APOSTROPHE,MOUSE_MIDDLE"
+    },
+    "selectionModeCycle": {
+      "keys": "LEFT_CONTROL,APOSTROPHE"
+    },
+    "toggleAllRendering": {
+      "keys": "APOSTROPHE,R"
+    },
+    "toggleSchematicRendering": {
+      "keys": "APOSTROPHE,G"
+    },
+    "toolEnabledToggle": {
+      "keys": "APOSTROPHE,T"
+    },
+    "rerenderSchematic": {
+      "keys": "F3,APOSTROPHE"
+    }
+  },
+  "Visuals": {
+    "schematicOverlayTypeExtra": false
+  }
+}
