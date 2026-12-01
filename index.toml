@@ -61,6 +61,11 @@ hash = "5f825042bee3e2bd843c3a3d75ac7e6a83f0bf1b1faa78f94cdde97f2933ffca"
 metafile = true
 
 [[files]]
+file = "mods/buildnotes-1.4.0-26.3.jar.pw.toml"
+hash = "3602554d8495da9f87a2db4cad67214c22a81d9f15df57d47754234e8c8854ce"
+metafile = true
+
+[[files]]
 file = "mods/bundle-api-fabric-5.0.0+26.3.jar.pw.toml"
 hash = "894cb09598d7e8ab7ae0b7114387a6fd07121154a33957c282cf30aa3e96898c"
 metafile = true
@@ -218,6 +223,11 @@ metafile = true
 [[files]]
 file = "mods/modmenu-21.0.0.jar.pw.toml"
 hash = "e8b22aa11c3346f0d564d60dd2dd8be99b40f99b6c534cd6a6ae3b5f7ef02259"
+metafile = true
+
+[[files]]
+file = "mods/modonomicon-26.3-fabric-2.23.2.jar.pw.toml"
+hash = "cd99f42916552871f27e79229ce1c16d65739689b03d4835a451d6b34e49c544"
 metafile = true
 
 [[files]]

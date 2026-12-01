@@ -1,0 +1,8 @@
+name = "buildnotes-1.4.0-26.3"
+filename = "buildnotes-1.4.0-26.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/1v2FSkam/versions/P0qA76DI/buildnotes-1.4.0-26.3.jar"
+hash-format = "sha512"
+hash = "d38b9632f09cc7f449072540110700250025bb6a10a474751cfc5394295839e24de57636d883cad867dd92ec1fa10deacbf1423834d45942f537d61f41aee043"

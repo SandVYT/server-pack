@@ -1,0 +1,8 @@
+name = "modonomicon-26.3-fabric-2.23.2"
+filename = "modonomicon-26.3-fabric-2.23.2.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/692GClaE/versions/7LAmdzcL/modonomicon-26.3-fabric-2.23.2.jar"
+hash-format = "sha512"
+hash = "05eb2ab9b4c198792170bf7f1a2a174af2b3bbac0aa473a98f16ba034b90469bb7d376433a04610c068c35482c08a5413a09bc0c8955431310ef1cffdf1cd319"
