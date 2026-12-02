@@ -471,6 +471,10 @@ hash = "fde2dff1303e44270fd2bde94796d187126e6f96c93b814ee0a32bfe87bcd991"
 metafile = true
 
 [[files]]
+file = "schematics/DamAndWaterMill/dam_00_all_steps.litematic"
+hash = "474268e5227fb19437913caf71ee1253a6623b8ca2e3810a9a03849e88e28dcf"
+
+[[files]]
 file = "schematics/DamAndWaterMill/dam_00_whole_build.litematic"
 hash = "e8583f70fb5e246ff3dae865da386dbbdbb9fc80091d01def5274cde99862d4f"
 
@@ -505,6 +509,10 @@ hash = "47b107638d76782d46d43a336c8952893893ab9d53e094a19ed7eea24ee5231c"
 [[files]]
 file = "schematics/DamAndWaterMill/dam_08_water_wheel.litematic"
 hash = "1add0e40de17e9f3a25bfc8c2c437d84a747fb341abe3ce844d3c065c72b6704"
+
+[[files]]
+file = "schematics/LakeBridge/bridge_00_all_steps.litematic"
+hash = "dbef8512096d591ae9a1c1ea7f9732cffd711aef0647a8d1908a0fd09df7fb4a"
 
 [[files]]
 file = "schematics/LakeBridge/bridge_00_whole_build.litematic"
@@ -553,6 +561,10 @@ hash = "e496630d805cc5b8341fd652d68fc5eeb685d4444d4647a39ce5d18aff9295bf"
 [[files]]
 file = "schematics/LakeBridge/bridge_11_glass_pavilion_and_waystone.litematic"
 hash = "3b450f377d491bbd5d2331d35796600f468fb8a70c8819f74a5391b6ad61b209"
+
+[[files]]
+file = "schematics/LakesideHouse/house_00_all_steps.litematic"
+hash = "7a309ecdd20fd95548f570f4c05e880bdd9c9b22784bb05d387ea46ad62d374b"
 
 [[files]]
 file = "schematics/LakesideHouse/house_00_whole_build.litematic"
