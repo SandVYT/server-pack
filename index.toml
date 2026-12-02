@@ -61,6 +61,11 @@ hash = "5f825042bee3e2bd843c3a3d75ac7e6a83f0bf1b1faa78f94cdde97f2933ffca"
 metafile = true
 
 [[files]]
+file = "mods/browsermod-0.1-26.3.jar.pw.toml"
+hash = "69b2640b539e645354b9282c171e155f131cb5c80b48bcf3b1112d023426808d"
+metafile = true
+
+[[files]]
 file = "mods/buildnotes-1.4.0-26.3.jar.pw.toml"
 hash = "3602554d8495da9f87a2db4cad67214c22a81d9f15df57d47754234e8c8854ce"
 metafile = true
@@ -308,6 +313,11 @@ metafile = true
 [[files]]
 file = "mods/ResourcefulLib-6.0.1.jar.pw.toml"
 hash = "973462ef5cd3ce9959434478ffcb93bc97cf37842711b886a159ee06c7295401"
+metafile = true
+
+[[files]]
+file = "mods/rinku_fabric_3.0.5_MC_26.3.jar.pw.toml"
+hash = "42516466c6aea8e9d8f52dda0c52dcd2a3cbf61fc745fc620739416a79d81937"
 metafile = true
 
 [[files]]

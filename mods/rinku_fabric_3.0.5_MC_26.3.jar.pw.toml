@@ -1,0 +1,8 @@
+name = "rinku_fabric_3.0.5_MC_26.3"
+filename = "rinku_fabric_3.0.5_MC_26.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/bQhBuv7x/versions/ndYZwoFD/rinku_fabric_3.0.5_MC_26.3.jar"
+hash-format = "sha512"
+hash = "575f3de3df2eaeaab05bf014080125690b7874686f14aa2600f8442ad84903057e2a39db6e0ce8b495236ac2274a009c5c49c56cb92ab5dc16ef221ab4a6b306"

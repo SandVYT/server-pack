@@ -1,0 +1,8 @@
+name = "browsermod-0.1-26.3"
+filename = "browsermod-0.1-26.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/FiBuNrpc/versions/GLnY3Ynl/browsermod-0.1-26.3.jar"
+hash-format = "sha512"
+hash = "0106a1ff48675775ce8b44ff0699371088df89be966267b4b09d38a65c0d6108f3df6f3fa0c352309f26415b38dc2daea09443ae32902f20fd27ab1529faec7b"
