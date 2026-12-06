@@ -261,11 +261,6 @@ hash = "a1d4c9d0fccf556cb405bcee2153e80a7a06143658ed7bd4845d772c3741e10f"
 metafile = true
 
 [[files]]
-file = "mods/nuit-fabric-1.0.0-beta.6+mc26.3.jar.pw.toml"
-hash = "59e633b9ac91d752af9885733cdc8f59835c722c5133c2a54f2ce774c55308cf"
-metafile = true
-
-[[files]]
 file = "mods/paladins-fabric-3.1.4.1+26.3.jar.pw.toml"
 hash = "90e3cbc1dcf4a221a7dc97e3e00e01ad1fef6e012a17ed7de1d8beaa441dee16"
 metafile = true
@@ -448,11 +443,6 @@ metafile = true
 [[files]]
 file = "resourcepacks/Better Lanterns v1.4.0 - 26.2+26.3.zip.pw.toml"
 hash = "4acab11ed77f83ee233ff96cd7022fd1ea64fe92003e5cde8cdf7bfa4192430a"
-metafile = true
-
-[[files]]
-file = "resourcepacks/Dramatic Skys Demo 1.5.3.36.6.zip.pw.toml"
-hash = "74d9b5e7641fd9432c6b135c08af9657b8a86dff44fe282e6fc5bc48dbdadf0f"
 metafile = true
 
 [[files]]
