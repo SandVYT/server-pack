@@ -1,12 +1,12 @@
 name = "SandVYT's Server Pack"
 author = "SandVYT"
-version = "2026.12.08.2152"
+version = "2026.12.08.2205"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "232b8c56934847eec1bd218d876b971f5ebc4e94eb55a763df599c5ca2b5e436"
+hash = "b87e11871374ca2f4f20be5a4483512886afb49d1ce57c3df9d2415639a47ff0"
 
 [versions]
 minecraft = "26.3"
