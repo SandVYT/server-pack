@@ -564,11 +564,11 @@ hash = "3b450f377d491bbd5d2331d35796600f468fb8a70c8819f74a5391b6ad61b209"
 
 [[files]]
 file = "schematics/LakesideHouse/house_00_all_steps.litematic"
-hash = "028cb543c2ab5dd163256df50d374470024469032cee4041a9d139bddb25e0ac"
+hash = "7f09a4005781dfb2d260b1bfe311d9608b0f0d1c0c5c7c7024c8f43a9ff780a5"
 
 [[files]]
 file = "schematics/LakesideHouse/house_00_whole_build.litematic"
-hash = "466a5fe7c096784643b928835ad26e57a88e09927f34c241864d089c38ae86c9"
+hash = "1571847edd8a0597a2ef167bf695405fa6fc69080def5de16247fc46fce92c61"
 
 [[files]]
 file = "schematics/LakesideHouse/house_01_ground_slab_pond_and_deck.litematic"
@@ -596,7 +596,7 @@ hash = "a6a8f0d7921eb1fb467304fe27de7816facbd21f8a6d9cc4792e5a1b20f8a7b2"
 
 [[files]]
 file = "schematics/LakesideHouse/house_07_roof_and_greenhouse_beds.litematic"
-hash = "3a14bc5a81525f0fed80873478c0c25fbcd9e52f620195a4b201cd3c49ffcb0b"
+hash = "95bc300c321847417ad45744e53253eb1c04d5d1e969c24f50db5f22f725747f"
 
 [[files]]
 file = "schematics/LakesideHouse/house_08_greenhouse.litematic"
